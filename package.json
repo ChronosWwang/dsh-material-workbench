@@ -1,6 +1,6 @@
 {
   "name": "dsh-material-workbench",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Hot-material aggregation workbench for DSH: fetch trending items from platforms such as Bilibili/Weibo/Douyin and news sources, draft voiceover scripts with the configured DSH model, and export selections as JSON or Markdown.",
   "license": "MIT",
   "repository": {
