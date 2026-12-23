@@ -1,0 +1,13 @@
+- insert:
+    - id: material-workbench
+      name: 'dsh-material-workbench'
+      config:
+        fetchTimeoutMs: 15000
+        platforms:
+          - bilibili
+          - weibo
+          - douyin
+        modelProvider: bigmodel
+        modelName: glm-4.7-flash
+        modelTimeoutMs: 60000
+        modelMaxTokens: 2048

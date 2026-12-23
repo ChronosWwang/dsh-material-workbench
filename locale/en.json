@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hot material workbench",
+    "description": "Aggregates Bilibili hot items into one checkable list inside the DSH sidebar, generates voiceover scripts with the configured DSH model, and exports the selection as JSON or Markdown. Open it from the left sidebar (Trending icon below the official entries, before Settings). It does not edit videos and does not publish them. In the current phase only Bilibili is fetched; script generation needs an enabled DSH model, and without one the Generate button reports the missing service while fetching and export keep working. This plugin sends the selected item metadata to your configured model provider; enable it only with a provider you trust.",
+    "detail": "docs/DETAIL.md"
+  }
+}
