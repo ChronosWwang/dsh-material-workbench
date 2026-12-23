@@ -1,6 +1,6 @@
 {
   "name": "dsh-material-workbench",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hot-material aggregation workbench for DSH: fetch trending items from platforms such as Bilibili/Weibo/Douyin and news sources, draft voiceover scripts with the configured DSH model, and export selections as JSON or Markdown.",
   "license": "MIT",
   "repository": "https://github.com/ChronosWang/dsh-material-workbench",
@@ -22,7 +22,9 @@
     "LICENSE.md"
   ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,
