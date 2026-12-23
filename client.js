@@ -62,7 +62,7 @@ const WORK_BENCH_CSS = `
 `;
 
 window.__ModuleLoader__.load({
-  id: '@local/material-workbench',
+  id: 'dsh-material-workbench',
   factory(require) {
     var React = require('react');
     var h = React.createElement;
